@@ -1,0 +1,23 @@
+# Docteur 3B — robots.txt
+# Robots de prévisualisation des liens (Facebook, Messenger, Instagram)
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: Facebot
+Allow: /
+
+# Moteurs de recherche
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# Tous les autres robots
+User-agent: *
+Allow: /
+
+Sitemap: https://docteur3b.fr/sitemap.xml

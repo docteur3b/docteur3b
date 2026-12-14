@@ -1,0 +1,17 @@
+{
+  "_mode_d_emploi": "Ajoutez une vidéo en copiant le modèle de « _modele » dans la liste « videos ». Champs : serie = soignants ou patients-proches ; date = AAAA-MM-JJ (une date future reste masquée jusqu'au jour J) ; duree = m:ss ; youtube = identifiant de la vidéo (les caractères après v= ou après /shorts/) ; miniature = chemin d'une image dans assets/miniatures/ (facultatif) ; references = liste facultative ; publie = false pour masquer une vidéo. Voir README.md.",
+  "_modele": {
+    "titre": "Titre de la capsule",
+    "description": "Une ou deux phrases qui donnent envie de regarder.",
+    "serie": "soignants",
+    "categorie": "Douleur",
+    "duree": "1:30",
+    "date": "2027-01-15",
+    "youtube": "IDENTIFIANT",
+    "miniature": "assets/miniatures/titre-de-la-capsule.webp",
+    "references": [
+      { "texte": "HAS — Recommandation de bonne pratique (année)", "url": "https://www.has-sante.fr/" }
+    ]
+  },
+  "videos": []
+}

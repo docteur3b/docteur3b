@@ -1,0 +1,2 @@
+Déposez ici le générique sous le nom generique.mp3 (quelques secondes, idéalement moins de 300 Ko).
+Il ne sera jamais lancé automatiquement : seulement quand le visiteur clique sur « Écouter le générique ».

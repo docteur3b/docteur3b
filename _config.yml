@@ -1,0 +1,5 @@
+# Configuration GitHub Pages (Jekyll)
+# Les fichiers ci-dessous restent dans le dépôt mais ne sont PAS publiés sur docteur3b.fr.
+exclude:
+  - README.md
+  - _config.yml

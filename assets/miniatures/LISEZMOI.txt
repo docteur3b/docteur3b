@@ -1,0 +1,2 @@
+Déposez ici les miniatures des vidéos : format .webp ou .jpg, 1280 x 720 px (16/9), moins de 150 Ko.
+Nom conseillé : titre-de-la-video.webp, puis indiquez ce chemin dans videos.json.
