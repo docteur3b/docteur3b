@@ -69,14 +69,14 @@ Aucune connexion à YouTube n'a lieu avant le clic du visiteur sur « Lire » (l
 
 ## 3. Réseaux sociaux
 
-Facebook et Instagram sont actifs (accueil et pied de page de chaque page, nouvel onglet, sans widget ni traceur) et déclarés dans les données structurées (`sameAs`).
+Facebook, Instagram et YouTube (https://www.youtube.com/@docteur3b) sont actifs (accueil et pied de page de chaque page, nouvel onglet, sans widget ni traceur) et déclarés dans les données structurées (`sameAs`).
 
-YouTube et LinkedIn sont masqués. Pour en activer un, renseigner son adresse officielle en haut de `script.js` :
+LinkedIn est masqué. Pour l'activer, renseigner son adresse officielle en haut de `script.js` :
 
 ```js
 const RESEAUX = {
-  youtube: "https://www.youtube.com/@...",
-  linkedin: ""
+  youtube: "",
+  linkedin: "https://www.linkedin.com/..."
 };
 ```
 

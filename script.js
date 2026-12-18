@@ -12,7 +12,7 @@ const RESEAUX = {
   youtube: "",
   linkedin: ""
 };
-/* Facebook et Instagram sont déjà actifs dans le pied de page de chaque page HTML.
+/* Facebook, Instagram et YouTube sont déjà actifs dans le pied de page de chaque page HTML.
    Un réseau renseigné ci-dessus apparaît automatiquement, dans un nouvel onglet. */
 
 /* ----------------------------------------------------------
